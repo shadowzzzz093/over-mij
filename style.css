@@ -1,0 +1,30 @@
+body{
+background-color: grey;
+}
+
+h1{
+font-size: xx-large;
+color: darkred;
+}
+
+h2{
+    font-size: xx-large;
+    color: darkblue;
+}
+
+ul{
+    color: rgb(44, 4, 81);
+    font-size: large;
+}
+
+img{
+    width: 600px;
+}
+
+#item1{
+    color: rgb(0, 195, 221);
+}
+
+#item2{
+    color: rgb(0, 195, 221);
+}
